@@ -3,12 +3,12 @@
     {
       "slot": 1,
       "rarity": "common",
-      "finish": "phantom",
-      "uploadTimestamp": "2026-11-28T02:19:36.35048+00:00",
-      "name": "Rebel Card — Arch_Fluffy",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20261127_211931_4ea3a9_Arch_Fluffy.png",
-      "creator": "Arch_Fluffy",
-      "series": "5th Anniversary",
+      "finish": "standard",
+      "uploadTimestamp": "2026-12-05T01:18:03.064751+00:00",
+      "name": "Rebel Card — Vocarei",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20261204_201755_a55971_Vocarei.png",
+      "creator": "Vocarei",
+      "series": "S2 - Red Wave",
       "description": "STATIC IS THE SOUND OF FREEDOM LOADING.",
       "number_in_series": "1"
     },

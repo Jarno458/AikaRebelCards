@@ -74,14 +74,14 @@
     },
     {
       "slot": 7,
-      "rarity": "common",
-      "finish": "foil",
-      "uploadTimestamp": "2026-11-28T15:36:41.804499+00:00",
-      "name": "Rebel Card — Gabura",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20261128_103635_a21e5d_Gabura.png",
-      "creator": "Gabura",
-      "series": "5th Anniversary",
-      "description": "STATIC IS THE SOUND OF FREEDOM LOADING.",
+      "rarity": "epic",
+      "finish": "standard",
+      "uploadTimestamp": "2026-12-05T02:20:45.236437+00:00",
+      "name": "Rebel Card — WASABIFUNK",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20261204_212041_e53793_WASABIFUNK.png",
+      "creator": "WASABIFUNK",
+      "series": "S2 - Red Wave",
+      "description": "THE UNDERGROUND IS EVERYWHERE NOW.",
       "number_in_series": "1"
     },
     {

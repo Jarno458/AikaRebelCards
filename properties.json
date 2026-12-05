@@ -50,14 +50,14 @@
     },
     {
       "slot": 5,
-      "rarity": "common",
+      "rarity": "uncommon",
       "finish": "standard",
-      "uploadTimestamp": "2026-11-28T15:57:36.900314+00:00",
-      "name": "Rebel Card — Arch_Fluffy",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20261128_105730_6c8892_Arch_Fluffy.png",
-      "creator": "Arch_Fluffy",
-      "series": "5th Anniversary",
-      "description": "CODE IS OUR ARMOR. RHYTHM IS OUR BLOOD.",
+      "uploadTimestamp": "2026-12-05T15:10:50.50756+00:00",
+      "name": "Rebel Card — Gabura",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20261205_101044_cd94e4_Gabura.png",
+      "creator": "Gabura",
+      "series": "S2 - Red Wave",
+      "description": "THE BEAT IS THE WEAPON. AIM CAREFULLY.",
       "number_in_series": "1"
     },
     {

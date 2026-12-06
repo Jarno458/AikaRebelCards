@@ -62,14 +62,14 @@
     },
     {
       "slot": 6,
-      "rarity": "epic",
-      "finish": "standard",
-      "uploadTimestamp": "2026-12-05T02:50:27.692149+00:00",
-      "name": "Rebel Card — style47",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20261204_215020_471ddb_style47.png",
-      "creator": "style47",
+      "rarity": "uncommon",
+      "finish": "foil",
+      "uploadTimestamp": "2026-12-06T19:27:47.168174+00:00",
+      "name": "Rebel Card — Gabura",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20261206_142742_b426dd_Gabura.png",
+      "creator": "Gabura",
       "series": "S2 - Red Wave",
-      "description": "WE DON'T BROADCAST WE INVADE.",
+      "description": "THEY CONTROL THE SYSTEM. WE CONTROL THE FREQUENCY.",
       "number_in_series": "1"
     },
     {

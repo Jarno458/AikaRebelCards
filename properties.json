@@ -26,14 +26,14 @@
     },
     {
       "slot": 3,
-      "rarity": "rare",
-      "finish": "standard",
-      "uploadTimestamp": "2026-12-05T15:32:20.966187+00:00",
-      "name": "Rebel Card — Gabura",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20261205_103214_c18ba1_Gabura.png",
-      "creator": "Gabura",
+      "rarity": "common",
+      "finish": "foil",
+      "uploadTimestamp": "2026-12-06T20:16:35.964552+00:00",
+      "name": "Rebel Card — Vocarei",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20261206_151628_eb5c23_Vocarei.png",
+      "creator": "Vocarei",
       "series": "S2 - Red Wave",
-      "description": "EVERY DROP IS A DECLARATION OF WAR.",
+      "description": "IF THE AIRWAVES ARE SILENT, MAKE THEM SCREAM.",
       "number_in_series": "1"
     },
     {

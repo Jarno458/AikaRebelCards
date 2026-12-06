@@ -86,15 +86,15 @@
     },
     {
       "slot": 8,
-      "rarity": "legendary",
-      "finish": "gold",
-      "uploadTimestamp": "2026-12-05T02:14:17.968034+00:00",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20261204_211413_44d11b_Vocarei.png",
-      "creator": "Vocarei",
+      "rarity": "common",
+      "finish": "foil",
+      "uploadTimestamp": "2026-12-06T19:20:28.125221+00:00",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20261206_142016_ec527e_Gabura.png",
+      "creator": "Gabura",
       "series": "S2 - Red Wave",
-      "description": "WE DON'T BROADCAST WE INVADE.",
+      "description": "EVERY DROP IS A DECLARATION OF WAR.",
       "number_in_series": "1",
-      "name": "Rebel Card — Vocarei"
+      "name": "Rebel Card — Gabura"
     },
     {
       "slot": 9,

@@ -74,14 +74,14 @@
     },
     {
       "slot": 7,
-      "rarity": "epic",
+      "rarity": "uncommon",
       "finish": "standard",
-      "uploadTimestamp": "2026-12-05T02:20:45.236437+00:00",
-      "name": "Rebel Card — WASABIFUNK",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20261204_212041_e53793_WASABIFUNK.png",
-      "creator": "WASABIFUNK",
+      "uploadTimestamp": "2026-12-06T19:24:02.003524+00:00",
+      "name": "Rebel Card — Vocarei",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20261206_142355_0cc31a_Vocarei.png",
+      "creator": "Vocarei",
       "series": "S2 - Red Wave",
-      "description": "THE UNDERGROUND IS EVERYWHERE NOW.",
+      "description": "WE DON'T BROADCAST WE INVADE.",
       "number_in_series": "1"
     },
     {

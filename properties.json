@@ -2,14 +2,14 @@
   "cards": [
     {
       "slot": 1,
-      "rarity": "uncommon",
-      "finish": "foil",
-      "uploadTimestamp": "2026-12-05T15:48:53.722746+00:00",
-      "name": "Rebel Card — style47",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20261205_104842_c1ca8e_style47.png",
-      "creator": "style47",
+      "rarity": "rare",
+      "finish": "standard",
+      "uploadTimestamp": "2026-12-12T01:00:33.993681+00:00",
+      "name": "Rebel Card — Gabura_",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20261211_200028_c5a1b8_Gabura_.png",
+      "creator": "Gabura_",
       "series": "S2 - Red Wave",
-      "description": "STATIC IS THE SOUND OF FREEDOM LOADING.",
+      "description": "THEY CAN LOCK THE DOORS. WE OWN THE WIRES.",
       "number_in_series": "1"
     },
     {

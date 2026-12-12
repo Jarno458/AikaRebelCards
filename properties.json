@@ -62,14 +62,14 @@
     },
     {
       "slot": 6,
-      "rarity": "uncommon",
-      "finish": "foil",
-      "uploadTimestamp": "2026-12-06T19:27:47.168174+00:00",
-      "name": "Rebel Card — Gabura",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20261206_142742_b426dd_Gabura.png",
-      "creator": "Gabura",
+      "rarity": "rare",
+      "finish": "gold",
+      "uploadTimestamp": "2026-12-12T02:28:44.788888+00:00",
+      "name": "Rebel Card — Arch_Fluffy",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20261211_212839_8b7eb5_Arch_Fluffy.png",
+      "creator": "Arch_Fluffy",
       "series": "S2 - Red Wave",
-      "description": "THEY CONTROL THE SYSTEM. WE CONTROL THE FREQUENCY.",
+      "description": "IF THE AIRWAVES ARE SILENT, MAKE THEM SCREAM.",
       "number_in_series": "1"
     },
     {

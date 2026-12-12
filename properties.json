@@ -110,14 +110,14 @@
     },
     {
       "slot": 10,
-      "rarity": "epic",
-      "finish": "cracked",
-      "uploadTimestamp": "2026-12-12T01:14:18.725076+00:00",
-      "creator": "style47",
+      "rarity": "rare",
+      "finish": "standard",
+      "uploadTimestamp": "2026-12-12T15:15:26.75452+00:00",
+      "creator": "Vocarei",
       "series": "S2 - Red Wave",
-      "description": "THEY CONTROL THE SYSTEM. WE CONTROL THE FREQUENCY.",
-      "name": "Rebel Card — style47",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20261211_201412_979209_style47.png",
+      "description": "CODE IS OUR ARMOR. RHYTHM IS OUR BLOOD.",
+      "name": "Rebel Card — Vocarei",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20261212_101521_205d38_Vocarei.png",
       "number_in_series": "1"
     }
   ],

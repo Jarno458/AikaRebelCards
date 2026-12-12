@@ -86,13 +86,13 @@
     },
     {
       "slot": 8,
-      "rarity": "common",
-      "finish": "foil",
-      "uploadTimestamp": "2026-12-06T19:20:28.125221+00:00",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20261206_142016_ec527e_Gabura.png",
+      "rarity": "rare",
+      "finish": "gold",
+      "uploadTimestamp": "2026-12-12T01:41:46.432918+00:00",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20261211_204141_c87869_Gabura.png",
       "creator": "Gabura",
       "series": "S2 - Red Wave",
-      "description": "EVERY DROP IS A DECLARATION OF WAR.",
+      "description": "THE UNDERGROUND IS EVERYWHERE NOW.",
       "number_in_series": "1",
       "name": "Rebel Card — Gabura"
     },

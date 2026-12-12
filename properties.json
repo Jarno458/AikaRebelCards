@@ -50,12 +50,12 @@
     },
     {
       "slot": 5,
-      "rarity": "uncommon",
-      "finish": "standard",
-      "uploadTimestamp": "2026-12-12T02:35:15.958469+00:00",
-      "name": "Rebel Card — WASABIFUNK",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20261211_213512_8755b1_WASABIFUNK.png",
-      "creator": "WASABIFUNK",
+      "rarity": "common",
+      "finish": "foil",
+      "uploadTimestamp": "2026-12-12T16:23:54.969033+00:00",
+      "name": "Rebel Card — Vocarei",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20261212_112347_e2fc2c_Vocarei.png",
+      "creator": "Vocarei",
       "series": "S2 - Red Wave",
       "description": "THEY CAN LOCK THE DOORS. WE OWN THE WIRES.",
       "number_in_series": "1"

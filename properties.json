@@ -62,14 +62,14 @@
     },
     {
       "slot": 6,
-      "rarity": "rare",
-      "finish": "gold",
-      "uploadTimestamp": "2026-12-12T02:28:44.788888+00:00",
-      "name": "Rebel Card — Arch_Fluffy",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20261211_212839_8b7eb5_Arch_Fluffy.png",
-      "creator": "Arch_Fluffy",
+      "rarity": "legendary",
+      "finish": "standard",
+      "uploadTimestamp": "2026-12-12T16:11:22.975097+00:00",
+      "name": "Rebel Card — style47",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20261212_111118_b34ae3_style47.png",
+      "creator": "style47",
       "series": "S2 - Red Wave",
-      "description": "IF THE AIRWAVES ARE SILENT, MAKE THEM SCREAM.",
+      "description": "THE BEAT IS THE WEAPON. AIM CAREFULLY.",
       "number_in_series": "1"
     },
     {

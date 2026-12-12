@@ -2,14 +2,14 @@
   "cards": [
     {
       "slot": 1,
-      "rarity": "rare",
-      "finish": "standard",
-      "uploadTimestamp": "2026-12-12T01:00:33.993681+00:00",
-      "name": "Rebel Card — Gabura_",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20261211_200028_c5a1b8_Gabura_.png",
-      "creator": "Gabura_",
+      "rarity": "uncommon",
+      "finish": "gold",
+      "uploadTimestamp": "2026-12-12T03:01:26.709164+00:00",
+      "name": "Rebel Card — WASABIFUNK",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20261211_220121_31f84f_WASABIFUNK.png",
+      "creator": "WASABIFUNK",
       "series": "S2 - Red Wave",
-      "description": "THEY CAN LOCK THE DOORS. WE OWN THE WIRES.",
+      "description": "IF THE AIRWAVES ARE SILENT, MAKE THEM SCREAM.",
       "number_in_series": "1"
     },
     {

@@ -74,14 +74,14 @@
     },
     {
       "slot": 7,
-      "rarity": "uncommon",
-      "finish": "foil",
-      "uploadTimestamp": "2026-12-12T16:08:57.921889+00:00",
+      "rarity": "common",
+      "finish": "standard",
+      "uploadTimestamp": "2026-12-13T20:01:44.535964+00:00",
       "name": "Rebel Card — Gabura",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20261212_110853_00b427_Gabura.png",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20261213_150139_0ca848_Gabura.png",
       "creator": "Gabura",
       "series": "S2 - Red Wave",
-      "description": "CODE IS OUR ARMOR. RHYTHM IS OUR BLOOD.",
+      "description": "NO FREQUENCY GOES UNCONTESTED.",
       "number_in_series": "1"
     },
     {

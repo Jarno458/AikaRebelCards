@@ -110,14 +110,14 @@
     },
     {
       "slot": 10,
-      "rarity": "rare",
-      "finish": "standard",
-      "uploadTimestamp": "2026-12-12T15:15:26.75452+00:00",
-      "creator": "Vocarei",
+      "rarity": "uncommon",
+      "finish": "foil",
+      "uploadTimestamp": "2026-12-13T19:40:17.589528+00:00",
+      "creator": "Gabura",
       "series": "S2 - Red Wave",
-      "description": "CODE IS OUR ARMOR. RHYTHM IS OUR BLOOD.",
-      "name": "Rebel Card — Vocarei",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20261212_101521_205d38_Vocarei.png",
+      "description": "THEY TRY TO QUIET US. WE MAKE NOISE.",
+      "name": "Rebel Card — Gabura",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20261213_144011_2b6a97_Gabura.png",
       "number_in_series": "1"
     }
   ],

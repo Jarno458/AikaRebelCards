@@ -110,14 +110,14 @@
     },
     {
       "slot": 10,
-      "rarity": "uncommon",
+      "rarity": "rare",
       "finish": "foil",
-      "uploadTimestamp": "2026-12-13T19:40:17.589528+00:00",
-      "creator": "Gabura",
+      "uploadTimestamp": "2026-12-19T02:34:46.557092+00:00",
+      "creator": "Vocarei",
       "series": "S2 - Red Wave",
-      "description": "THEY TRY TO QUIET US. WE MAKE NOISE.",
-      "name": "Rebel Card — Gabura",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20261213_144011_2b6a97_Gabura.png",
+      "description": "WE DON'T BROADCAST WE INVADE.",
+      "name": "Rebel Card — Vocarei",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20261218_213113_7b651a_Vocarei.png",
       "number_in_series": "1"
     }
   ],

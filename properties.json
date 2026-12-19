@@ -2,14 +2,14 @@
   "cards": [
     {
       "slot": 1,
-      "rarity": "common",
-      "finish": "standard",
-      "uploadTimestamp": "2026-12-13T19:35:28.216557+00:00",
-      "name": "Rebel Card — Gabura",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20261213_143520_9f3798_Gabura.png",
-      "creator": "Gabura",
+      "rarity": "uncommon",
+      "finish": "gold",
+      "uploadTimestamp": "2026-12-19T02:26:26.786611+00:00",
+      "name": "Rebel Card — style47",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20261218_212251_fc0425_style47.png",
+      "creator": "style47",
       "series": "S2 - Red Wave",
-      "description": "THEY CAN LOCK THE DOORS. WE OWN THE WIRES.",
+      "description": "NO FREQUENCY GOES UNCONTESTED.",
       "number_in_series": "1"
     },
     {

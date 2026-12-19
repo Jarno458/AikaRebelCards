@@ -14,14 +14,14 @@
     },
     {
       "slot": 2,
-      "rarity": "common",
-      "finish": "standard",
-      "uploadTimestamp": "2026-12-13T19:11:15.74411+00:00",
-      "name": "Rebel Card — Gabura",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20261213_141105_281964_Gabura.png",
-      "creator": "Gabura",
+      "rarity": "uncommon",
+      "finish": "foil",
+      "uploadTimestamp": "2026-12-19T01:40:59.528394+00:00",
+      "name": "Rebel Card — Arch_Fluffy",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20261218_203725_d08f1c_Arch_Fluffy.png",
+      "creator": "Arch_Fluffy",
       "series": "S2 - Red Wave",
-      "description": "WE DON'T BROADCAST WE INVADE.",
+      "description": "THEY CONTROL THE SYSTEM. WE CONTROL THE FREQUENCY.",
       "number_in_series": "1"
     },
     {

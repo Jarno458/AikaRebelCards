@@ -110,14 +110,14 @@
     },
     {
       "slot": 10,
-      "rarity": "rare",
-      "finish": "foil",
-      "uploadTimestamp": "2026-12-19T02:34:46.557092+00:00",
-      "creator": "Vocarei",
+      "rarity": "common",
+      "finish": "standard",
+      "uploadTimestamp": "2026-12-26T02:36:48.138665+00:00",
+      "creator": "Gabura",
       "series": "S2 - Red Wave",
-      "description": "WE DON'T BROADCAST WE INVADE.",
-      "name": "Rebel Card — Vocarei",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20261218_213113_7b651a_Vocarei.png",
+      "description": "NO FREQUENCY GOES UNCONTESTED.",
+      "name": "Rebel Card — Gabura",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20261225_213655_965e1d_Gabura.png",
       "number_in_series": "1"
     }
   ],

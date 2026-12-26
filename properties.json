@@ -27,13 +27,13 @@
     {
       "slot": 3,
       "rarity": "common",
-      "finish": "foil",
-      "uploadTimestamp": "2026-12-19T01:27:20.007072+00:00",
-      "name": "Rebel Card — Vocarei",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20261218_202346_1bf18d_Vocarei.png",
-      "creator": "Vocarei",
+      "finish": "standard",
+      "uploadTimestamp": "2026-12-26T01:50:35.287814+00:00",
+      "name": "Rebel Card — Gabura",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20261225_205044_87904b_Gabura.png",
+      "creator": "Gabura",
       "series": "S2 - Red Wave",
-      "description": "THEY CAN LOCK THE DOORS. WE OWN THE WIRES.",
+      "description": "IF THE AIRWAVES ARE SILENT, MAKE THEM SCREAM.",
       "number_in_series": "1"
     },
     {

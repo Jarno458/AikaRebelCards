@@ -38,14 +38,14 @@
     },
     {
       "slot": 4,
-      "rarity": "common",
-      "finish": "foil",
-      "uploadTimestamp": "2026-12-19T01:13:56.836543+00:00",
-      "name": "Rebel Card — style47",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20261218_201021_13323f_style47.png",
-      "creator": "style47",
+      "rarity": "uncommon",
+      "finish": "standard",
+      "uploadTimestamp": "2026-12-26T01:45:45.654091+00:00",
+      "name": "Rebel Card — Gabura",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20261225_204553_384f3e_Gabura.png",
+      "creator": "Gabura",
       "series": "S2 - Red Wave",
-      "description": "EVERY DROP IS A DECLARATION OF WAR.",
+      "description": "THE BEAT IS THE WEAPON. AIM CAREFULLY.",
       "number_in_series": "1"
     },
     {

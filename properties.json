@@ -2,12 +2,12 @@
   "cards": [
     {
       "slot": 1,
-      "rarity": "uncommon",
-      "finish": "standard",
-      "uploadTimestamp": "2026-12-26T02:11:36.110501+00:00",
-      "name": "Rebel Card — Gabura",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20261225_211143_0cbbfc_Gabura.png",
-      "creator": "Gabura",
+      "rarity": "common",
+      "finish": "gold",
+      "uploadTimestamp": "2026-12-26T16:17:02.75548+00:00",
+      "name": "Rebel Card — style47",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20261226_111711_0b1a99_style47.png",
+      "creator": "style47",
       "series": "S2 - Red Wave",
       "description": "WE DON'T BROADCAST WE INVADE.",
       "number_in_series": "1"

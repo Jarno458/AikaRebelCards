@@ -62,14 +62,14 @@
     },
     {
       "slot": 6,
-      "rarity": "rare",
+      "rarity": "uncommon",
       "finish": "standard",
-      "uploadTimestamp": "2026-12-26T01:27:21.768314+00:00",
-      "name": "Rebel Card — Vocarei",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20261225_202730_e36dbc_Vocarei.png",
-      "creator": "Vocarei",
+      "uploadTimestamp": "2026-12-26T15:32:11.464998+00:00",
+      "name": "Rebel Card — style47",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20261226_103218_b4f370_style47.png",
+      "creator": "style47",
       "series": "S2 - Red Wave",
-      "description": "WE DON'T BROADCAST WE INVADE.",
+      "description": "EVERY DROP IS A DECLARATION OF WAR.",
       "number_in_series": "1"
     },
     {

@@ -38,14 +38,14 @@
     },
     {
       "slot": 4,
-      "rarity": "uncommon",
-      "finish": "standard",
-      "uploadTimestamp": "2026-12-26T01:45:45.654091+00:00",
+      "rarity": "epic",
+      "finish": "foil",
+      "uploadTimestamp": "2026-12-26T15:44:36.246655+00:00",
       "name": "Rebel Card — Gabura",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20261225_204553_384f3e_Gabura.png",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20261226_104446_0cec39_Gabura.png",
       "creator": "Gabura",
       "series": "S2 - Red Wave",
-      "description": "THE BEAT IS THE WEAPON. AIM CAREFULLY.",
+      "description": "IF THE AIRWAVES ARE SILENT, MAKE THEM SCREAM.",
       "number_in_series": "1"
     },
     {

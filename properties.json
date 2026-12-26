@@ -74,14 +74,14 @@
     },
     {
       "slot": 7,
-      "rarity": "common",
+      "rarity": "uncommon",
       "finish": "standard",
-      "uploadTimestamp": "2026-12-13T20:01:44.535964+00:00",
-      "name": "Rebel Card — Gabura",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20261213_150139_0ca848_Gabura.png",
-      "creator": "Gabura",
+      "uploadTimestamp": "2026-12-26T01:23:38.929694+00:00",
+      "name": "Rebel Card — Arch_Fluffy",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20261225_202346_1812b4_Arch_Fluffy.png",
+      "creator": "Arch_Fluffy",
       "series": "S2 - Red Wave",
-      "description": "NO FREQUENCY GOES UNCONTESTED.",
+      "description": "THEY TRY TO QUIET US. WE MAKE NOISE.",
       "number_in_series": "1"
     },
     {

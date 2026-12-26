@@ -74,14 +74,14 @@
     },
     {
       "slot": 7,
-      "rarity": "uncommon",
-      "finish": "standard",
-      "uploadTimestamp": "2026-12-26T01:23:38.929694+00:00",
-      "name": "Rebel Card — Arch_Fluffy",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20261225_202346_1812b4_Arch_Fluffy.png",
-      "creator": "Arch_Fluffy",
+      "rarity": "legendary",
+      "finish": "cracked",
+      "uploadTimestamp": "2026-12-26T15:21:47.897087+00:00",
+      "name": "Rebel Card — Vocarei",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20261226_102158_b8d837_Vocarei.png",
+      "creator": "Vocarei",
       "series": "S2 - Red Wave",
-      "description": "THEY TRY TO QUIET US. WE MAKE NOISE.",
+      "description": "THE BEAT IS THE WEAPON. AIM CAREFULLY.",
       "number_in_series": "1"
     },
     {

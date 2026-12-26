@@ -26,14 +26,14 @@
     },
     {
       "slot": 3,
-      "rarity": "common",
-      "finish": "standard",
-      "uploadTimestamp": "2026-12-26T01:50:35.287814+00:00",
+      "rarity": "rare",
+      "finish": "foil",
+      "uploadTimestamp": "2026-12-26T15:46:44.033048+00:00",
       "name": "Rebel Card — Gabura",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20261225_205044_87904b_Gabura.png",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20261226_104654_672181_Gabura.png",
       "creator": "Gabura",
       "series": "S2 - Red Wave",
-      "description": "IF THE AIRWAVES ARE SILENT, MAKE THEM SCREAM.",
+      "description": "SILENCE THEM WITH SOUND. BURN IT DOWN WITH BASS.",
       "number_in_series": "1"
     },
     {

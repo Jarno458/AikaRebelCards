@@ -38,12 +38,12 @@
     },
     {
       "slot": 4,
-      "rarity": "epic",
+      "rarity": "common",
       "finish": "foil",
-      "uploadTimestamp": "2026-12-26T15:44:36.246655+00:00",
-      "name": "Rebel Card — Gabura",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20261226_104446_0cec39_Gabura.png",
-      "creator": "Gabura",
+      "uploadTimestamp": "2026-12-27T20:27:36.290227+00:00",
+      "name": "Rebel Card — style47",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20261227_152745_555a71_style47.png",
+      "creator": "style47",
       "series": "S2 - Red Wave",
       "description": "IF THE AIRWAVES ARE SILENT, MAKE THEM SCREAM.",
       "number_in_series": "1"

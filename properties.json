@@ -26,14 +26,14 @@
     },
     {
       "slot": 3,
-      "rarity": "rare",
-      "finish": "foil",
-      "uploadTimestamp": "2026-12-26T15:46:44.033048+00:00",
-      "name": "Rebel Card — Gabura",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20261226_104654_672181_Gabura.png",
-      "creator": "Gabura",
+      "rarity": "common",
+      "finish": "standard",
+      "uploadTimestamp": "2026-12-27T20:30:22.865533+00:00",
+      "name": "Rebel Card — Vocarei",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20261227_153033_d7fe5f_Vocarei.png",
+      "creator": "Vocarei",
       "series": "S2 - Red Wave",
-      "description": "SILENCE THEM WITH SOUND. BURN IT DOWN WITH BASS.",
+      "description": "THE BEAT IS THE WEAPON. AIM CAREFULLY.",
       "number_in_series": "1"
     },
     {

@@ -86,15 +86,15 @@
     },
     {
       "slot": 8,
-      "rarity": "rare",
-      "finish": "foil",
-      "uploadTimestamp": "2026-12-26T15:17:38.740251+00:00",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20261226_101745_9d6351_Gabura.png",
-      "creator": "Gabura",
+      "rarity": "uncommon",
+      "finish": "standard",
+      "uploadTimestamp": "2026-12-27T19:22:18.558797+00:00",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20261227_142225_bdaa23_style47.png",
+      "creator": "style47",
       "series": "S2 - Red Wave",
-      "description": "THEY TRY TO QUIET US. WE MAKE NOISE.",
+      "description": "IF THE AIRWAVES ARE SILENT, MAKE THEM SCREAM.",
       "number_in_series": "1",
-      "name": "Rebel Card — Gabura"
+      "name": "Rebel Card — style47"
     },
     {
       "slot": 9,

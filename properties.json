@@ -26,14 +26,14 @@
     },
     {
       "slot": 3,
-      "rarity": "common",
-      "finish": "standard",
-      "uploadTimestamp": "2026-12-27T20:30:22.865533+00:00",
-      "name": "Rebel Card — Vocarei",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20261227_153033_d7fe5f_Vocarei.png",
-      "creator": "Vocarei",
+      "rarity": "epic",
+      "finish": "glitch",
+      "uploadTimestamp": "2027-01-02T15:29:28.988644+00:00",
+      "name": "Rebel Card — style47",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20270102_102942_591560_style47.png",
+      "creator": "style47",
       "series": "S2 - Red Wave",
-      "description": "THE BEAT IS THE WEAPON. AIM CAREFULLY.",
+      "description": "NO FREQUENCY GOES UNCONTESTED.",
       "number_in_series": "1"
     },
     {

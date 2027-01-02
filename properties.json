@@ -110,14 +110,14 @@
     },
     {
       "slot": 10,
-      "rarity": "rare",
-      "finish": "standard",
-      "uploadTimestamp": "2027-01-02T01:09:30.56019+00:00",
-      "creator": "style47",
+      "rarity": "common",
+      "finish": "retro",
+      "uploadTimestamp": "2027-01-02T15:47:06.856609+00:00",
+      "creator": "Arch_Fluffy",
       "series": "S2 - Red Wave",
-      "description": "CODE IS OUR ARMOR. RHYTHM IS OUR BLOOD.",
-      "name": "Rebel Card — style47",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20270101_200935_968d14_style47.png",
+      "description": "IF THE AIRWAVES ARE SILENT, MAKE THEM SCREAM.",
+      "name": "Rebel Card — Arch_Fluffy",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20270102_104722_af1c3c_Arch_Fluffy.png",
       "number_in_series": "1"
     }
   ],

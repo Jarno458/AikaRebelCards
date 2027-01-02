@@ -62,14 +62,14 @@
     },
     {
       "slot": 6,
-      "rarity": "rare",
-      "finish": "standard",
-      "uploadTimestamp": "2026-12-27T19:28:32.722919+00:00",
-      "name": "Rebel Card — Arch_Fluffy",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20261227_142843_879ebc_Arch_Fluffy.png",
-      "creator": "Arch_Fluffy",
+      "rarity": "uncommon",
+      "finish": "gold",
+      "uploadTimestamp": "2027-01-02T02:06:10.420925+00:00",
+      "name": "Rebel Card — style47",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20270101_210622_b5c235_style47.png",
+      "creator": "style47",
       "series": "S2 - Red Wave",
-      "description": "EVERY DROP IS A DECLARATION OF WAR.",
+      "description": "NO FREQUENCY GOES UNCONTESTED.",
       "number_in_series": "1"
     },
     {

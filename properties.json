@@ -50,14 +50,14 @@
     },
     {
       "slot": 5,
-      "rarity": "common",
-      "finish": "foil",
-      "uploadTimestamp": "2026-12-27T19:48:01.849125+00:00",
-      "name": "Rebel Card — Vocarei",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20261227_144810_c063f6_Vocarei.png",
-      "creator": "Vocarei",
+      "rarity": "uncommon",
+      "finish": "standard",
+      "uploadTimestamp": "2027-01-02T02:27:24.726627+00:00",
+      "name": "Rebel Card — Arch_Fluffy",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20270101_212736_204473_Arch_Fluffy.png",
+      "creator": "Arch_Fluffy",
       "series": "S2 - Red Wave",
-      "description": "WE DON'T BROADCAST WE INVADE.",
+      "description": "THE BEAT IS THE WEAPON. AIM CAREFULLY.",
       "number_in_series": "1"
     },
     {

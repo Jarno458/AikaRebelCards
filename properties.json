@@ -74,14 +74,14 @@
     },
     {
       "slot": 7,
-      "rarity": "common",
-      "finish": "standard",
-      "uploadTimestamp": "2026-12-27T19:27:03.737412+00:00",
-      "name": "Rebel Card — Vocarei",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20261227_142713_2f98e4_Vocarei.png",
-      "creator": "Vocarei",
+      "rarity": "rare",
+      "finish": "neon",
+      "uploadTimestamp": "2027-01-02T01:40:57.283897+00:00",
+      "name": "Rebel Card — Arch_Fluffy",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20270101_204109_22f20a_Arch_Fluffy.png",
+      "creator": "Arch_Fluffy",
       "series": "S2 - Red Wave",
-      "description": "THE UNDERGROUND IS EVERYWHERE NOW.",
+      "description": "NO FREQUENCY GOES UNCONTESTED.",
       "number_in_series": "1"
     },
     {

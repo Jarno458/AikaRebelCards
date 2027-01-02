@@ -74,14 +74,14 @@
     },
     {
       "slot": 7,
-      "rarity": "rare",
-      "finish": "neon",
-      "uploadTimestamp": "2027-01-02T01:40:57.283897+00:00",
-      "name": "Rebel Card — Arch_Fluffy",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20270101_204109_22f20a_Arch_Fluffy.png",
-      "creator": "Arch_Fluffy",
+      "rarity": "uncommon",
+      "finish": "standard",
+      "uploadTimestamp": "2027-01-02T16:08:46.660158+00:00",
+      "name": "Rebel Card — Gabura",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20270102_110900_462cfa_Gabura.png",
+      "creator": "Gabura",
       "series": "S2 - Red Wave",
-      "description": "NO FREQUENCY GOES UNCONTESTED.",
+      "description": "THE BEAT IS THE WEAPON. AIM CAREFULLY.",
       "number_in_series": "1"
     },
     {

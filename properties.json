@@ -110,14 +110,14 @@
     },
     {
       "slot": 10,
-      "rarity": "uncommon",
-      "finish": "phantom",
-      "uploadTimestamp": "2026-12-27T18:54:12.385498+00:00",
-      "creator": "Gabura",
+      "rarity": "rare",
+      "finish": "standard",
+      "uploadTimestamp": "2027-01-02T01:09:30.56019+00:00",
+      "creator": "style47",
       "series": "S2 - Red Wave",
       "description": "CODE IS OUR ARMOR. RHYTHM IS OUR BLOOD.",
-      "name": "Rebel Card — Gabura",
-      "image_url": "https://cdn.rebelcards.cc/cards/card_20261227_135420_174ab1_Gabura.png",
+      "name": "Rebel Card — style47",
+      "image_url": "https://cdn.rebelcards.cc/cards/card_20270101_200935_968d14_style47.png",
       "number_in_series": "1"
     }
   ],
